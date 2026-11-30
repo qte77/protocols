@@ -1,0 +1,17 @@
+---
+# Dependabot: github-actions only (this repo has no package manifests with dependencies).
+# Cooldown: version updates skip releases younger than 7 days; security updates are not delayed.
+# No custom labels: Dependabot applies its default labels and creates them when missing.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: "chore(ci)"
+    groups:
+      github-actions:
+        patterns: ["*"]

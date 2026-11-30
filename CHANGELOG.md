@@ -10,6 +10,8 @@ described in `README.md`; this file tracks changes to the repo as a whole.
 
 ### Added
 
+- `.github/dependabot.yml`: weekly Dependabot version updates for GitHub Actions (one grouped PR)
+  with a 7-day cooldown
 - `workflow-definition/v1`: the launch contract. JSON Schema (draft 2020-12)
   for a language-neutral workflow/usecase definition, covering the shared
   `id` + ordered `stages[].name` envelope, the Python engine's
