@@ -88,7 +88,7 @@ runtime.
   re-run the consumer's own validation before merging.
 - Fixtures are part of the contract: every `valid/` fixture must validate
   and every `invalid/` fixture must fail, enforced by
-  `.github/workflows/validate.yml` on every push and PR, using two
+  `.github/workflows/validate.yml` on every PR and push to `main`, using two
   independent validators (`ajv` and `check-jsonschema`) so dialect drift
   between implementations is caught.
 
