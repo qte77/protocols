@@ -2,7 +2,7 @@
 # sync.sh - vendor a pinned qte77/protocols tag into a consumer repo.
 #
 # This repo publishes exactly one contract: workflow-definition/v1. Consumers
-# (qte77/azure-doc-workflows, qte77/ldnmxx-hack) should never point at a
+# (the Python engine, qte77/ldnmxx-hack) should never point at a
 # moving branch - pin a git tag and re-run this script to bump it deliberately.
 #
 # Usage:

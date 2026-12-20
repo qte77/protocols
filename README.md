@@ -35,7 +35,7 @@ half-finished ones.
 
 | Consumer | Language | Validator |
 | --- | --- | --- |
-| qte77/azure-doc-workflows | Python | pydantic model + `jsonschema` (or `check-jsonschema` in CI) against `workflow-definition/v1` |
+| Python consumer | Python | pydantic model + `jsonschema` (or `check-jsonschema` in CI) against `workflow-definition/v1` |
 | qte77/ldnmxx-hack (Cloudflare Worker) | TypeScript | `ajv` (draft 2020-12, with `ajv-formats`) against `workflow-definition/v1` |
 
 Vendor a pinned tag into your repo with `scripts/sync.sh`:
@@ -94,13 +94,12 @@ runtime.
 
 ## Refs
 
-- Python engine models: `qte77/azure-doc-workflows` (`Workflow`/`Stage`,
-  pydantic).
+- Python engine models: `Workflow`/`Stage` (pydantic).
 - TS engine models: `qte77/ldnmxx-hack` (`UsecaseDef`/`StageDef`,
   `worker/src/usecases.ts`).
-- Per-language `system` prompts: `qte77/azure-doc-workflows#167`.
-- Structural gate / `required_sections`: `qte77/azure-doc-workflows` ADR-0005.
-- Cached prompt prefix / `cache_prefix`: `qte77/azure-doc-workflows` ADR-0006.
+- Per-language `system` prompts: `Stage.system` in the Python engine.
+- Structural gate / `required_sections`: the Python engine.
+- Cached prompt prefix / `cache_prefix`: the Python engine.
 
 ## License
 

@@ -20,7 +20,7 @@ described in `README.md`; this file tracks changes to the repo as a whole.
   `events`/`exec` stage fields, and an `output` block that is a `oneOf` of
   the two engines' output shapes.
 - Fixtures under `fixtures/workflow-definition/v1/`: real-world examples
-  converted from `azure-doc-workflows` (`image-triage.yaml`) and
+  converted from a Python consumer (`image-triage.yaml`) and
   `ldnmxx-hack` (`founders-copilot.json`, renamed `span` to `name`), a
   minimal example, a per-language `system` example, and four invalid
   fixtures covering the schema's core failure modes.
@@ -33,3 +33,4 @@ described in `README.md`; this file tracks changes to the repo as a whole.
 
 - The validate workflow runs on pull requests and on pushes to `main`, no longer on pushes to other branches.
 - The validate workflow sets up Node 24 instead of 22 for the ajv-cli job (estate move to Node 24 only).
+- Generic wording for the Python consumer in the README, schema descriptions, sync script and fixture notes.
