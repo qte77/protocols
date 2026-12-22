@@ -35,5 +35,8 @@ described in `README.md`; this file tracks changes to the repo as a whole.
 - The validate workflow sets up Node 24 instead of 22 for the ajv-cli job (estate move to Node 24 only).
 - Generic wording for the Python consumer in the README, schema descriptions, sync script and fixture notes.
 - The Python consumer's fixture is now `valid/image-triage.json`, matching its `id`; `scripts/sync.sh` fetches the
-  new name. Consumers that vendor it get the new filename on their next sync.
+  new name. Consumers that vendor it get the new filename on their next sync; `sync.sh` does not delete the old
+  file, so remove it by hand.
+- README: the `curl` example fetches `sync.sh` from the pinned tag, not `main`, so the script always matches the
+  fixture list of the tag it vendors.
 - README and `scripts/sync.sh` usage: the examples use the real tag names (`workflow-definition/v1.0.2`), not `v1.0.0`.

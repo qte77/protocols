@@ -41,7 +41,7 @@ half-finished ones.
 Vendor a pinned tag into your repo with `scripts/sync.sh`:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/qte77/protocols/main/scripts/sync.sh | sh -s -- workflow-definition/v1.0.2 vendor/protocols
+curl -fsSL https://raw.githubusercontent.com/qte77/protocols/workflow-definition/v1.0.2/scripts/sync.sh | sh -s -- workflow-definition/v1.0.2 vendor/protocols
 ```
 
 or, if you have this repo checked out locally:
