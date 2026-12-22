@@ -9,7 +9,7 @@
 #   ./sync.sh <tag> <target-dir>
 #
 # Example:
-#   ./sync.sh v1.0.0 vendor/protocols
+#   ./sync.sh workflow-definition/v1.0.2 vendor/protocols
 #
 # Writes (relative to <target-dir>):
 #   schemas/workflow-definition/v1/workflow-definition.schema.json
@@ -29,7 +29,7 @@ TARGET="${2:?usage: sync.sh <tag> <target-dir>}"
 RAW="https://raw.githubusercontent.com/${REPO}/${TAG}"
 CONTRACT="workflow-definition/v1"
 
-VALID_FIXTURES="azure-image-triage ldnmxx-founders-copilot minimal system-per-language"
+VALID_FIXTURES="image-triage ldnmxx-founders-copilot minimal system-per-language"
 INVALID_FIXTURES="empty-stages stage-missing-name bad-output non-string-id"
 
 mkdir -p \
