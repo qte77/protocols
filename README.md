@@ -41,13 +41,13 @@ half-finished ones.
 Vendor a pinned tag into your repo with `scripts/sync.sh`:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/qte77/protocols/main/scripts/sync.sh | sh -s -- v1.0.0 vendor/protocols
+curl -fsSL https://raw.githubusercontent.com/qte77/protocols/main/scripts/sync.sh | sh -s -- workflow-definition/v1.0.2 vendor/protocols
 ```
 
 or, if you have this repo checked out locally:
 
 ```sh
-./scripts/sync.sh v1.0.0 vendor/protocols
+./scripts/sync.sh workflow-definition/v1.0.2 vendor/protocols
 ```
 
 This writes `vendor/protocols/schemas/workflow-definition/v1/...` and
@@ -83,7 +83,7 @@ runtime.
   for a **breaking** change - most notably, adding a new **required** field.
   A new optional field, a loosened constraint, or a new documented
   engine-specific key is not breaking and stays within the same `vN`.
-- Consumers pin an exact git tag (e.g. `v1.0.0`) via `scripts/sync.sh` -
+- Consumers pin an exact git tag (e.g. `workflow-definition/v1.0.2`) via `scripts/sync.sh` -
   never track a branch. Bump the pin deliberately, in its own commit, and
   re-run the consumer's own validation before merging.
 - Fixtures are part of the contract: every `valid/` fixture must validate
